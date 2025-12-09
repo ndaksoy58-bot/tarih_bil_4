@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Sokullu Mehmet Paşa’nın Projeleri</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  body{font-family:system-ui;background:#eef2f3;margin:0;padding:20px;}
+  h1{text-align:center;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:15px;margin-top:20px;}
+  .box{background:#fff;padding:15px;border-radius:12px;cursor:pointer;box-shadow:0 2px 5px rgba(0,0,0,.1);transition:.2s;}
+  .box:hover{transform:scale(1.03);}
+  .title{font-weight:700;font-size:1.1rem;}
+  .content{display:none;margin-top:8px;font-size:0.95rem;}
+</style>
+</head>
+<body>
+
+<h1>Sokullu Mehmet Paşa’nın Üç Büyük Projesi</h1>
+<p style="text-align:center;">Kutulara tıklayarak projelerin amaçlarını görebilirsin.</p>
+
+<div class="grid">
+
+  <div class="box" onclick="toggle(this)">
+    <div class="title">Don–Volga Projesi</div>
+    <div class="content">
+      • Don ve Volga nehirlerini birleştirmek<br>
+      • İran’a deniz yolu baskısı kurmak<br>
+      • İpek Yolu’nu canlandırmak<br>
+      • Türk dünyasıyla dayanışmayı artırmak :contentReference[oaicite:6]{index=6}
+    </div>
+  </div>
+
+  <div class="box" onclick="toggle(this)">
+    <div class="title">Süveyş Kanalı Projesi</div>
+    <div class="content">
+      • Akdeniz–Kızıldeniz bağlantısı<br>
+      • Portekiz baskısını azaltmak<br>
+      • Baharat Yolu’nu canlandırmak<br>
+      • Osmanlı vergi gelirlerini artırmak :contentReference[oaicite:7]{index=7}
+    </div>
+  </div>
+
+  <div class="box" onclick="toggle(this)">
+    <div class="title">Karadeniz–Marmara Projesi</div>
+    <div class="content">
+      • İznik Gölü ve Sakarya Irmağı üzerinden bağlantı<br>
+      • İstanbul Boğazı yoğunluğunu azaltmak :contentReference[oaicite:8]{index=8}
+    </div>
+  </div>
+
+</div>
+
+<script>
+function toggle(el){
+  const c = el.querySelector(".content");
+  c.style.display = c.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
